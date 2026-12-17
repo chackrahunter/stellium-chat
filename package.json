@@ -37,5 +37,8 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "typescript": "^5.7.3",
     "ws": "^8.21.3"
+  },
+  "overrides": {
+    "tar": "^8.1.9"
   }
 }
